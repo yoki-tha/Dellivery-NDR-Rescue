@@ -1,0 +1,3 @@
+ndr.db
+__pycache__/
+data/*.jsonl
